@@ -1,0 +1,142 @@
+{
+  "fetched": "2026-12-07",
+  "skills": [
+    {
+      "id": "humanizer",
+      "repo": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "stars": 77984,
+      "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+      "commitDate": "2026-11-19",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ],
+      "sha": {
+        "SKILL.md": "bc51a89764e96c0178c707a2a7158d8dca4e6920",
+        "LICENSE": "625297fb778f32eb39d3a5b97e3e3b611b7304d6"
+      },
+      "path": {
+        "SKILL.md": "SKILL.md",
+        "LICENSE": "LICENSE"
+      }
+    },
+    {
+      "id": "humanizer-zh",
+      "repo": "op7418/Humanizer-zh",
+      "url": "https://github.com/op7418/Humanizer-zh",
+      "stars": 24529,
+      "commit": "f4518a8eab97b8bfebc66a89d34320a89bef6930",
+      "commitDate": "2026-09-23",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ],
+      "sha": {
+        "SKILL.md": "ef07b54da21a41d4a7e4fe0b0afb928f597eb684",
+        "LICENSE": "e43848adc64286ff652e9be646e18ae0606162c7"
+      },
+      "path": {
+        "SKILL.md": "SKILL.md",
+        "LICENSE": "LICENSE"
+      }
+    },
+    {
+      "id": "academic",
+      "repo": "AIScientists-Dev/academic-humanizer",
+      "url": "https://github.com/AIScientists-Dev/academic-humanizer",
+      "stars": 7275,
+      "commit": "94b88b23703bed7df507acae7d6d5876209a0cdf",
+      "commitDate": "2026-07-03",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ],
+      "sha": {
+        "SKILL.md": "afb7d8da3cba41b47365730ceed40fa5a72d8097",
+        "LICENSE": "a4bc177491beda92665d628d86299630ac0abefa"
+      },
+      "path": {
+        "SKILL.md": "SKILL.md",
+        "LICENSE": "LICENSE"
+      }
+    },
+    {
+      "id": "sepia",
+      "repo": "Nanako0129/sepia",
+      "url": "https://github.com/Nanako0129/sepia",
+      "stars": 4055,
+      "commit": "c2d7c3d47bd5e4ab6bde0bcf78edd8a02526ef37",
+      "commitDate": "2026-12-06",
+      "files": [
+        "SKILL.md",
+        "references/discourse-pass.md",
+        "references/domains/dev-replies.md",
+        "references/domains/journalism.md",
+        "references/domains/postmortems.md",
+        "references/domains/release-notes.md",
+        "references/domains/tech-articles.md",
+        "references/domains/tickets.md",
+        "references/languages/zh.md",
+        "references/model-fingerprints.md",
+        "references/narrative-pass.md",
+        "references/professional-pass.md",
+        "references/rubric.md",
+        "references/style-pass.md",
+        "references/voice-skills.md",
+        "references/voices/PERSONA-TEMPLATE.md",
+        "references/voices/hemingway.md",
+        "references/voices/personas/nyaneko.md",
+        "references/voices/registry.md",
+        "references/voices/tw-journalism.md",
+        "LICENSE"
+      ],
+      "sha": {
+        "SKILL.md": "9f4961d17252607970ca5b930807e9bd9d845493",
+        "references/discourse-pass.md": "d75285a161b8137d4a3b859541dae1cdf62eee2f",
+        "references/domains/dev-replies.md": "6662ee2c0a7a02b4b4e9b14e8f943855039a1643",
+        "references/domains/journalism.md": "f1d1be053ec9712b1660a04abee0b57913cdf4f7",
+        "references/domains/postmortems.md": "9ce895dd989eb4f8bdfa815bf6c4c5ade1c1d9e8",
+        "references/domains/release-notes.md": "2cfdda62ecab284279ae4f8be4c1efce9a7ddf61",
+        "references/domains/tech-articles.md": "1ce89d0fd6472561924a58397a6b17add3a5a2f2",
+        "references/domains/tickets.md": "6972c36c3ec7b9229605e57842f72eeb806a7d62",
+        "references/languages/zh.md": "b72aadb88ae83e0850be5881649f5ee8ebfb04a0",
+        "references/model-fingerprints.md": "c9d4b9b2be7f48a97698268be38fb719c9b2dcd5",
+        "references/narrative-pass.md": "d311a31e3e8609ef111a98ab78e5caebca957bf1",
+        "references/professional-pass.md": "333e9731979c698481e13f288a305d08cf72d771",
+        "references/rubric.md": "969be443b2a4a5f3554030b69e51c0917e8cceb7",
+        "references/style-pass.md": "fe6e031bc0360eff7678b4ca0a1265bc7a402dff",
+        "references/voice-skills.md": "62d1c59ecc32c440dc4518a27cb637de20ab1b9e",
+        "references/voices/PERSONA-TEMPLATE.md": "a53ea20e19da94037792dcd52007ece04e47d9b2",
+        "references/voices/hemingway.md": "ea3fcd0cd78bb8d9a4215b4c64ebfea56f57f0b9",
+        "references/voices/personas/nyaneko.md": "805992520e3e7898813d91cd1c1a964d0f39990f",
+        "references/voices/registry.md": "1b0078723b646a103e19793650c17519d9f6d39f",
+        "references/voices/tw-journalism.md": "429c2e5cf46155114a392b080e8025336149376b",
+        "LICENSE": "8168a989db907a10605f36aff7a70b6f45c75a0c"
+      },
+      "path": {
+        "SKILL.md": "skills/sepia/SKILL.md",
+        "references/discourse-pass.md": "skills/sepia/references/discourse-pass.md",
+        "references/domains/dev-replies.md": "skills/sepia/references/domains/dev-replies.md",
+        "references/domains/journalism.md": "skills/sepia/references/domains/journalism.md",
+        "references/domains/postmortems.md": "skills/sepia/references/domains/postmortems.md",
+        "references/domains/release-notes.md": "skills/sepia/references/domains/release-notes.md",
+        "references/domains/tech-articles.md": "skills/sepia/references/domains/tech-articles.md",
+        "references/domains/tickets.md": "skills/sepia/references/domains/tickets.md",
+        "references/languages/zh.md": "skills/sepia/references/languages/zh.md",
+        "references/model-fingerprints.md": "skills/sepia/references/model-fingerprints.md",
+        "references/narrative-pass.md": "skills/sepia/references/narrative-pass.md",
+        "references/professional-pass.md": "skills/sepia/references/professional-pass.md",
+        "references/rubric.md": "skills/sepia/references/rubric.md",
+        "references/style-pass.md": "skills/sepia/references/style-pass.md",
+        "references/voice-skills.md": "skills/sepia/references/voice-skills.md",
+        "references/voices/PERSONA-TEMPLATE.md": "skills/sepia/references/voices/PERSONA-TEMPLATE.md",
+        "references/voices/hemingway.md": "skills/sepia/references/voices/hemingway.md",
+        "references/voices/personas/nyaneko.md": "skills/sepia/references/voices/personas/nyaneko.md",
+        "references/voices/registry.md": "skills/sepia/references/voices/registry.md",
+        "references/voices/tw-journalism.md": "skills/sepia/references/voices/tw-journalism.md",
+        "LICENSE": "LICENSE"
+      }
+    }
+  ]
+}
